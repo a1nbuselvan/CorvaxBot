@@ -11,7 +11,7 @@ module.exports = {
     client.user.setPresence({
       activities: [
         {
-          name: '👋 Welcoming Members | /help',
+          name: 'Welcoming Members | /help',
           type: ActivityType.Custom
         }
       ],
