@@ -1,0 +1,30 @@
+{
+  "name": "corvax-bot",
+  "version": "1.0.0",
+  "description": "Discord welcome bot with personalized member cards and configurable greetings",
+  "engines": {
+    "node": "20.x"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "welcome",
+    "welcome-card",
+    "corvax"
+  ],
+  "author": "Corvax Bot Team",
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.100",
+    "better-sqlite3": "^11.10.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^16.6.1"
+  }
+}
